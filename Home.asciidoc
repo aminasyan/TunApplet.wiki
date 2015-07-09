@@ -15,6 +15,7 @@ java-getopt-1.0.13.jar             https://www.gnu.org/software/java-getopt/
 log4j-1.2.16.jar                   http://logging.apache.org/log4j/
 properJavaRDP.jar                  http://sourceforge.net/projects/properjavardp/
 VncViewer.jar                      http://www.tightvnc.com/download.php
+
 NOTE: I had to recompile VncViewer.jar and put it in a package "org.vncviewer" per Oracle Java recommendation.
 
 Please keep in mind that as of Java 7 update ?? unsigned or self-signed applets are blocked from running. For testing purposes you can try Java 6 after which you can decide to buy a code signing certificate for your applet and libraries.
