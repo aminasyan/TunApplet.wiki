@@ -13,9 +13,13 @@ Screenshots:
 The applet uses the following libraries;
 
 jsch-0.1.52.jar (Java SSH library) http://www.jcraft.com/jsch/
+
 java-getopt-1.0.13.jar             https://www.gnu.org/software/java-getopt/
+
 log4j-1.2.16.jar                   http://logging.apache.org/log4j/
+
 properJavaRDP.jar                  http://sourceforge.net/projects/properjavardp/
+
 VncViewer.jar                      http://www.tightvnc.com/download.php
 
 NOTE: I had to recompile VncViewer.jar and put it in a package "org.vncviewer" per Oracle Java recommendation.
